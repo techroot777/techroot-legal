@@ -17,3 +17,8 @@ Privacy policies of Techroot apps.
 
 ## Tem Direito?
 - [Português](social-benefits/pt/)
+
+## PDF Kit
+- [English](pdf-kit/en/)
+- [Português](pdf-kit/pt/)
+- [Español](pdf-kit/es/)
