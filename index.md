@@ -22,3 +22,7 @@ Privacy policies of Techroot apps.
 - [English](pdf-kit/en/)
 - [Português](pdf-kit/pt/)
 - [Español](pdf-kit/es/)
+
+## Herói em Apuros / Hero in Trouble
+- [English](hero-in-trouble/en/)
+- [Português](hero-in-trouble/pt/)
