@@ -9,16 +9,28 @@ Last updated: 2026-11-28
 Hero in Trouble ("the game") is published by Techroot ("we"). This policy explains what the game does with information.
 
 ## What stays on your device
-The game works offline. Your progress (levels beaten, stars and volume) is stored only on your device.
+The game works without an internet connection. Your progress (levels won, stars and volume) is stored only on your device. We have no accounts and run no servers that receive your data.
 
-## What we do not collect
-We do not collect, send or share personal data. There are no ads, in-app purchases, accounts or analytics tools.
+## Information collected by advertising
+When online, the game shows ads provided by Google AdMob. Google and its partners may collect and use, under their own policies:
+- Advertising ID and device information (model, system version, language).
+- Approximate location, derived from the IP address.
+- Ad interaction data and basic diagnostics.
+
+This information is used to show, measure and personalize ads. We do not receive it and cannot link it to you. Google's policy: https://policies.google.com/technologies/ads
+
+## Your choices
+- In the European Economic Area, the United Kingdom and some other regions, the game asks for your consent before showing personalized ads. You can change your choice in Options > Ad privacy.
+- You can reset or delete the advertising ID in Android Settings > Google > Ads.
 
 ## Permissions
-The game does not request access to the internet, location, camera, microphone or your files.
+- **Internet and network state**: only to load ads.
+- **Advertising ID**: used by the ads service.
 
-## Deleting data
-Uninstalling the game, or clearing its data in Android settings, deletes your progress.
+The game does not ask for access to your camera, microphone, contacts, precise location or files.
+
+## Deleting your data
+Uninstalling the game, or clearing its data in Android settings, erases your progress.
 
 ## Children
 We collect no data from anyone, of any age.
